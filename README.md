@@ -4,8 +4,8 @@ PlugMind brings project chat, image, video and audio tools into one desktop work
 
 ## Get started
 
-1. [Download PlugMind.exe for Windows](https://github.com/ByErdem/PlugMind-Release/releases/latest/download/PlugMind.exe). This link always points to the latest stable release.
-2. Put the executable in a folder you can write to, then run it on 64-bit Windows.
+1. [Download PlugMind.zip for Windows](https://github.com/ByErdem/PlugMind-Release/releases/latest/download/PlugMind.zip). This link always points to the latest stable release.
+2. Right-click **PlugMind.zip**, choose **Extract All**, and select a folder you can write to. Open the extracted folder and run **PlugMind.exe** on 64-bit Windows.
 3. Sign in with your email and password or choose **Continue with Google**. To register, choose **Create account** to open the [PlugMind registration page](https://plugmindapp.web.app/giris?mode=kayit&source=desktop). Verify your email, then return to the app. If you forgot your password, choose **Forgot password?** and request a reset on the website.
 4. Choose **Models** to explore providers. Select a model and enter its API key if required. PlugMind sign-in does not include provider credits.
 
@@ -23,9 +23,11 @@ Once the balance reaches zero, you can still review saved work, browse models an
 
 ## Updates
 
-PlugMind checks GitHub Releases after sign-in and once an hour while running. When **Update available** appears, select **View release notes** to see the details. Choose **Later** to keep working and reopen the notice from the top bar. Save your work and finish running tasks before choosing **Update and restart**. PlugMind verifies the download and restarts. Sign in again to continue.
+If you use version 1.4.3 or earlier, download the latest ZIP manually and extract it after closing PlugMind. Those versions cannot install ZIP updates.
 
-If updating fails, check your connection and folder permissions. You can also close PlugMind and replace the executable with the latest download.
+Starting with version 1.4.4, PlugMind checks GitHub Releases after sign-in and once an hour while running. When **Update available** appears, select **View release notes** to see the details. Choose **Later** to keep working and reopen the notice from the top bar. Save your work and finish running tasks before choosing **Update and restart**. PlugMind verifies the download and restarts. Sign in again to continue.
+
+If updating fails, check your connection and folder permissions. You can also close PlugMind and extract the latest ZIP to replace the executable.
 
 ## Sign out
 
